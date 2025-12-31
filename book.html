@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Library System</title>
+  <link rel="stylesheet" href="book.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>Library System</h1>
+
+    <ul id="bookList"></ul>
+
+    <dialog id="dialog">
+      <form method="dialog">
+        <label>
+          Name
+          <input type="text" id="bookName" required>
+        </label>
+
+        <label>
+          Author
+          <input type="text" id="bookAuthor" required>
+        </label>
+
+        <label>
+          Number of Pages
+          <input type="number" id="bookPages" required>
+        </label>
+
+        <label>
+          Read
+          <input type="checkbox" id="bookRead">
+        </label>
+
+        <div class="dialog-buttons">
+          <button id="close" value="cancel">Cancel</button>
+          <button id= "add" value="confirm">Add</button>
+        </div>
+      </form>
+    </dialog>
+
+    <div class="button-group">
+      <button id="openDialog">Add a New Book</button>
+    </div>
+  </div>
+
+  <script src="book.js"></script>
+</body>
+</html>
